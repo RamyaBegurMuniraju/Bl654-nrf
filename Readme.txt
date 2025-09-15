@@ -45,7 +45,7 @@ pip3 install -r scripts/requirements.txt
 cd zephyr
 
 # Build sample for BL654 (nRF52840-based)
-west build -b nrf52840dongle_nrf52840 samples/bluetooth/hci_usb --pristine -- -DCONF_FILE=usbd_next_prj.conf
+west build -b nrf52840dongle/nrf52840 samples/bluetooth/hci_usb --pristine -- -DCONF_FILE=usbd_next_prj.conf
 ```
 
 * Output firmware: `build/zephyr/zephyr.hex`
